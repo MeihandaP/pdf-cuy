@@ -4,8 +4,8 @@ Aplikasi pribadi untuk **menggabungkan dan mengompres PDF** di Windows, berjalan
 
 ## Fitur
 
-- Gabung beberapa file PDF menjadi satu, dengan urutan yang bisa diatur.
-- Kompres PDF dengan tiga tingkat: Tinggi, Sedang, dan Kecil.
+- Gabung beberapa file PDF menjadi satu.
+- Kompres ukuran file PDF.
 - Pilih halaman yang tidak ingin dikompres (misalnya halaman e-Meterai).
 
 ## Persyaratan
