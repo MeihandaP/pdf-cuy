@@ -7,8 +7,6 @@ Aplikasi pribadi untuk **menggabungkan dan mengompres PDF** di Windows, berjalan
 - Gabung beberapa file PDF menjadi satu, dengan urutan yang bisa diatur.
 - Kompres PDF dengan tiga tingkat: Tinggi, Sedang, dan Kecil.
 - Pilih halaman yang tidak ingin dikompres (misalnya halaman e-Meterai).
-- Animasi loading selama proses berjalan.
-- Navigasi keyboard: panah Atas/Bawah untuk memilih file, Delete untuk menghapus.
 
 ## Persyaratan
 
@@ -38,11 +36,6 @@ Dengan modul [ps2exe](https://github.com/MScholtes/PS2EXE):
 Install-Module ps2exe -Scope CurrentUser
 Invoke-ps2exe -inputFile .\pdf-cuy.ps1 -outputFile ".\PDF CUY.exe" -noConsole -STA -iconFile .\pdf-cuy.ico -title "PDF CUY" -version "3.0.0.0"
 ```
-
-## Catatan
-
-- File hasil gabung dengan PdfSharp tidak selalu bisa dibaca kembali oleh PdfSharp. Dalam kasus itu, aplikasi otomatis beralih ke Ghostscript.
-- Kompresi membuat halaman menjadi lebih kecil, tetapi tidak selalu mengurangi ukuran untuk PDF yang sudah ringan.
 
 ## Lisensi
 
